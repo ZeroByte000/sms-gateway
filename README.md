@@ -147,7 +147,7 @@ LIMIT 1;
 
 4. **Clone project**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/ZeroByte000/sms-gateway
    cd sms-gateway
    ```
 
